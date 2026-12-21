@@ -1,4 +1,4 @@
-# 📖 Booked and Busy — Book Club Site
+# 📖 The Cackling Hens — Book Club Site
 
 A static book-club website hosted free on **GitHub Pages**, with shared ratings, reading progress, member stats, and an in-app **Admin panel** to manage the book list. Shared data is powered by a free **Supabase** backend using a **normalized schema** (one row per book, one row per reader, ratings referencing both via foreign keys).
 
@@ -176,7 +176,7 @@ Edit the `CONFIG` block near the top of the `<script>`:
 
 ```js
 const CONFIG = {
-  clubName: "Booked and Busy",
+  clubName: "The Cackling Hens",
   supabaseUrl: "https://YOURPROJECT.supabase.co",   // ← Project URL
   supabaseAnonKey: "YOUR_PUBLISHABLE_OR_ANON_KEY",   // ← API key
   booksTable: "books",
@@ -318,7 +318,7 @@ Requirements &amp; notes:
 
 ```js
 const CONFIG = {
-  clubName: "Booked and Busy",     // header + browser tab
+  clubName: "The Cackling Hens",     // header + browser tab
   supabaseUrl: "",                     // https://YOURPROJECT.supabase.co
   supabaseAnonKey: "",                  // publishable or anon key (client-safe)
   booksTable: "books",

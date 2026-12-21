@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Caveat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<title>Booked and Busy — Book Club</title>
+<title>Cackling Hens — Book Club</title>
 <style>
   :root{
     --bg:#f5f1e4;--bg-2:#ece4cd;--bg-glow:rgba(124,139,111,.16);
@@ -30,12 +30,15 @@
   body{font-family:var(--sans);color:var(--ink);background:var(--bg);min-height:100vh;-webkit-font-smoothing:antialiased;}
   a{color:var(--terracotta-deep)}
 
+  
   header.site{text-align:center;padding:40px 20px 20px;color:var(--ink);position:relative;}
   .crest{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);color:var(--ink-soft);letter-spacing:.22em;font-size:11px;text-transform:uppercase;font-weight:600;}
   .crest .dot{width:4px;height:4px;border-radius:50%;background:var(--terracotta)}
   .club-name{font-family:var(--serif);font-weight:600;font-size:22px;color:var(--ink);margin-top:6px}
   .tagline{color:var(--terracotta-deep);font-family:var(--hand);font-size:19px;letter-spacing:.01em;margin-top:2px;transform:rotate(-1.5deg);display:inline-block}
 
+  .site-logo {display: block; margin: 0 auto 1rem; max-width: 200px; height: auto;}
+  
   nav.tabs{max-width:980px;margin:6px auto 0;padding:18px 20px 0;display:flex;gap:22px;justify-content:center;flex-wrap:wrap;border-bottom:1px solid var(--line);}
   .tab{appearance:none;border:none;background:transparent;padding:6px 2px 14px;cursor:pointer;font-size:14px;color:var(--ink-soft);font-weight:500;transition:color .15s;font-family:var(--sans);border-bottom:2px solid transparent;margin-bottom:-1px;}
   .tab:hover{color:var(--ink)}
@@ -171,9 +174,10 @@
 </head>
 <body>
 <header class="site">
-  <div class="crest"><span class="dot"></span> Est. 2025 <span class="dot"></span></div>
+  <div class="crest"><span class="dot"></span> Est. 2027 <span class="dot"></span></div>
   <div class="club-name" id="club-name"></div>
-  <div class="tagline">Book Clerb.</div>
+  <div class="tagline">Book Club</div>
+  <img src="assets/cackling-hens-logo.png" alt="The Cackling Hens Book Club logo" class="site-logo" width="200">
   <div id="auth-bar" class="auth-bar"></div>
 </header>
 
@@ -384,7 +388,7 @@
    EDIT THIS CONFIG
    ============================================================ */
 const CONFIG = {
-  clubName: "Booked and Busy",
+  clubName: "Cackling Hens",
 
   // Your Supabase project (shared backend).
   supabaseUrl: "https://hwccxaykyabvykydiecw.supabase.co",
@@ -398,7 +402,7 @@ const CONFIG = {
   meetingsTable: "meetings",
 
   // Passcode to unlock the Admin tab. CHANGE THIS to something only you know.
-  adminPasscode: "Oriana"
+  adminPasscode: "Cacklinghens617"
 };
 
 /* ============================================================ */
